@@ -1,0 +1,53 @@
+2025-07-08 11:00:03,520 - INFO - ====== WebDriver manager ======
+2025-07-08 11:00:04,585 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:00:04,918 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:00:05,131 - INFO - Driver [C:\Users\Adnan Firdous\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-08 11:01:18,762 - WARNING - Timed out waiting for page elements
+2025-07-08 11:01:18,763 - WARNING - No results to save
+2025-07-08 11:01:28,833 - INFO - ====== WebDriver manager ======
+2025-07-08 11:01:29,737 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:01:29,962 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:01:30,184 - INFO - Driver [C:\Users\Adnan Firdous\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-08 11:02:25,921 - WARNING - Timed out waiting for page elements
+2025-07-08 11:02:25,922 - WARNING - No results to save
+2025-07-08 11:02:57,466 - INFO - [GeM] Starting scraping...
+2025-07-08 11:02:57,466 - INFO - ====== WebDriver manager ======
+2025-07-08 11:02:58,486 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:02:58,740 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:02:58,953 - INFO - Driver [C:\Users\Adnan Firdous\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-08 11:03:21,203 - INFO - [GeM] Processing page 1...
+2025-07-08 11:03:41,500 - WARNING - Timed out waiting for page elements
+2025-07-08 11:03:41,501 - WARNING - No results to save
+2025-07-08 11:03:47,533 - INFO - [JK] Starting scraping...
+2025-07-08 11:03:47,533 - INFO - ====== WebDriver manager ======
+2025-07-08 11:03:48,509 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:03:48,907 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:03:49,136 - INFO - Driver [C:\Users\Adnan Firdous\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-08 11:04:16,864 - INFO - [JK] Processing page 1...
+2025-07-08 11:04:37,266 - WARNING - Timed out waiting for results
+2025-07-08 11:04:37,267 - WARNING - No results to save
+2025-07-08 11:04:39,650 - INFO - Scraping completed. Check the output folder for results.
+2025-07-08 11:07:42,177 - INFO - [GeM] Starting scraping...
+2025-07-08 11:07:42,178 - INFO - ====== WebDriver manager ======
+2025-07-08 11:07:43,176 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:07:43,399 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:07:43,701 - INFO - Driver [C:\Users\Adnan Firdous\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-08 11:08:04,362 - INFO - [GeM] Processing page 1...
+2025-07-08 11:08:24,855 - WARNING - Timed out waiting for page elements
+2025-07-08 11:08:24,858 - WARNING - No results to save
+2025-07-08 11:08:50,693 - INFO - [JK] Starting scraping...
+2025-07-08 11:08:50,694 - INFO - ====== WebDriver manager ======
+2025-07-08 11:08:51,949 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:08:52,368 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:08:52,646 - INFO - Driver [C:\Users\Adnan Firdous\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-08 11:09:19,249 - INFO - [JK] Processing page 1...
+2025-07-08 11:09:39,744 - WARNING - Timed out waiting for results
+2025-07-08 11:09:39,744 - WARNING - No results to save
+2025-07-08 11:09:42,076 - INFO - Scraping completed. Check the output folder for results.
+2025-07-08 11:28:59,890 - INFO - Starting GeM scraping...
+2025-07-08 11:28:59,891 - INFO - ====== WebDriver manager ======
+2025-07-08 11:29:00,861 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:29:02,785 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-08 11:29:03,911 - INFO - Driver [C:\Users\Adnan Firdous\.wdm\drivers\chromedriver\win64\138.0.7204.92\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-08 11:29:51,209 - WARNING - Retrying page load (1/3)...
+2025-07-08 11:30:41,218 - WARNING - Retrying page load (2/3)...

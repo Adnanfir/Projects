@@ -1,0 +1,9 @@
+Name: Umar
+Age: 20
+ID: 165
+Phone: 2394805
+Email: umargmail.com
+Department: Cse
+Years of Experience: 1
+Qualifications: Btech
+Office Location: Main
